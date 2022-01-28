@@ -4,8 +4,8 @@
   "description": "",
   "license": "",
   "scripts": {
-    "build": "remix build",
-    "dev": "remix dev",
+    "build": "node init && remix build",
+    "dev": "node init && remix dev",
     "postinstall": "remix setup node",
     "seed": "node --reqeuire esbuild-register prisma/seed.ts",
     "vercel-build": "prisma generate && prisma migrate deploy && remix build",
